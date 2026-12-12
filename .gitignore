@@ -1,0 +1,22 @@
+# Secretos y entorno
+.env
+.venv/
+
+# Resultados de ejecución
+runs/
+
+# Archivos generados por Python y Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Archivos locales de Spark
+spark-warehouse/
+
+# Sistema
+Thumbs.db
+
+# graphify-axet
+.graphify/
+
+.graphifyignore
